@@ -1,8 +1,37 @@
 # Web APIs (V3)
 
-### API name here
+### Commands
 
-| Function | Chrome | Firefox | Safari |
+| Function/Event | Chrome | Firefox | Safari |
+| ------------ | ------- | -------- | ------ |
+| onCommand | Yes | 48 | 14 |
+
+### Runtime
+
+| Function/Event | Chrome | Firefox | Safari |
+| ------------ | ------- | -------- | ------ |
+| getURL | 22 | 45 | 14 |
+| id | 22 | 45 | 14 |
+| onInstalled | 22 | 55 | 14 |
+| onMessage | 26 | 45 | 14 |
+| onStartUp | 23 | 52 | 14 |
+| sendMessage | 26 | 45 | 14 |
+
+### Scripting
+
+| Function/Event | Chrome | Firefox | Safari |
+| ------------ | ------- | -------- | ------ |
+| asdas d | asdasd | asdas d |  |
+
+### Storage
+
+| Function/Event | Chrome | Firefox | Safari |
+| ------------ | ------- | -------- | ------ |
+| asdas d | asdasd | asdas d |  |
+
+### Tabs
+
+| Function/Event | Chrome | Firefox | Safari |
 | ------------ | ------- | -------- | ------ |
 | asdas d | asdasd | asdas d |  |
 
