@@ -4,7 +4,7 @@
 
 | Function/Event | Chrome | Firefox | Safari |
 | ------------ | ------- | -------- | ------ |
-| onCommand | Yes | 48 | 14 |
+| onCommand | Yes | 63 | 14 |
 
 ### Runtime
 
@@ -21,19 +21,26 @@
 
 | Function/Event | Chrome | Firefox | Safari |
 | ------------ | ------- | -------- | ------ |
-| asdas d | asdasd | asdas d |  |
+| ExecutionWorld.MAIN | 102 | :x: | 15.4 |
+| executeScript | 88 | 102 | 15.4 |
 
 ### Storage
 
 | Function/Event | Chrome | Firefox | Safari |
 | ------------ | ------- | -------- | ------ |
-| asdas d | asdasd | asdas d |  |
+| local | Yes | 48 | 14 |
+| onChanged | Yes | 45 | 14 |
 
 ### Tabs
 
 | Function/Event | Chrome | Firefox | Safari |
 | ------------ | ------- | -------- | ------ |
-| asdas d | asdasd | asdas d |  |
+| create.url | 5 | 57 | 14 |
+| query.active | Yes | 45 | 14 |
+| query.currentWindow | 19 | 45 | 14 |
+| query.lastFocusedWindow | 19 | 45 | 14 |
+| query.url | Yes | 56 | 14 |
+| sendMessage | Yes | 45 | 14 |
 
 # Manifest V3 Keys
 
