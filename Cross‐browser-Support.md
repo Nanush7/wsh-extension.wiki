@@ -50,6 +50,8 @@
 | action.default_popup | 88 | 109 | 15.4 |
 | background.service_worker | 88 | :x: | 15.4 |
 | background.page | :x: | 48 | 14 |
+| browser_specific_settings.gecko.strict_min_version | :x: | 42 | :x: |
+| minimum_chrome_version | Yes | :x: | :x: |
 | commands._execute_action | 88 | Yes | :x: |
 | content_scripts.js | Yes | 48 | 14 |
 | content_scripts.matches | Yes | 48 | 14 |
